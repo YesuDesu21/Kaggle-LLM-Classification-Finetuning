@@ -1,0 +1,50 @@
+# ==============================================================================
+# Data and Datasets (Crucial to prevent GitHub file size errors)
+# ==============================================================================
+# Ignore the specific large file causing issues
+llm-classification-finetuning/train.csv
+# Ignore all CSV and JSON data files in the data directories
+*.csv
+*.json
+*.parquet
+*.tsv
+
+# ==============================================================================
+# Machine Learning & AI Artifacts
+# ==============================================================================
+# Model checkpoints, saved weights, and fine-tuned parameters
+*.pt
+*.pth
+*.bin
+*.pkl
+*.h5
+checkpoint*/
+results/
+logs/
+
+# ==============================================================================
+# Environments & Jupyter Notebooks
+# ==============================================================================
+# Virtual environments
+.env/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints and autosaves
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ==============================================================================
+# Security & Configuration
+# ==============================================================================
+# Local environment variables containing API keys or private credentials
+.env
+
+# ==============================================================================
+# Operating System & IDE Files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
